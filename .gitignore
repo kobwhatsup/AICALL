@@ -1,0 +1,53 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Backend
+backend/target/
+backend/*/target/
+*.class
+*.jar
+*.war
+*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.pnp/
+frontend/.pnp.js
+frontend/coverage/
+frontend/.env.local
+frontend/.env.*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Docker
+docker/mysql/data/
+docker/redis/data/
+docker/minio/data/
+docker/elasticsearch/data/
+docker/rabbitmq/data/
+docker/freeswitch/recordings/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Logs
+logs/
+*.log
+
+# Temp files
+*.tmp
+*.temp
+*~
